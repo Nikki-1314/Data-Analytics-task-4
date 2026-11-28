@@ -1,0 +1,231 @@
+order_id,order_date,customer_name,region,category,product,quantity,unit_price,total_amount,payment_method,status,order_month
+ORD-1193,2026-01-01,Aarav Sharma,South,Electronics,Laptop Pro 15,7,1235.37,8647.59,Bank Transfer,Completed,2026-01
+ORD-1035,2026-01-02,Sneha Iyer,West,Furniture,Standing Desk,9,542.06,4878.54,Bank Transfer,Pending,2026-01
+ORD-1181,2026-01-05,Siddharth Kulkarni,West,Electronics,USB-C Hub,10,53.36,533.6,Cash,Completed,2026-01
+ORD-1169,2026-01-06,Karthik Rao,South,Electronics,Wireless Mouse,4,35.06,140.24,UPI,Cancelled,2026-01
+ORD-1215,2026-01-06,Priya Nair,North,Furniture,Standing Desk,8,560.95,4487.6,UPI,Completed,2026-01
+ORD-1160,2026-01-07,Karthik Rao,North,Furniture,Monitor Stand,8,77.73,621.84,Bank Transfer,Completed,2026-01
+ORD-1212,2026-01-09,Neha Reddy,South,Furniture,Monitor Stand,8,78.28,626.24,Credit Card,Completed,2026-01
+ORD-1090,2026-01-10,Rahul Mehta,East,Furniture,Monitor Stand,9,75.86,682.74,Credit Card,Completed,2026-01
+ORD-1116,2026-01-11,Siddharth Kulkarni,North,Electronics,Wireless Mouse,6,35.53,213.18,Bank Transfer,Cancelled,2026-01
+ORD-1103,2026-01-12,Siddharth Kulkarni,East,Furniture,Monitor Stand,9,77.16,694.44,Bank Transfer,Pending,2026-01
+ORD-1073,2026-01-13,Sneha Iyer,South,Furniture,Ergonomic Chair,5,306.2,1531.0,UPI,Pending,2026-01
+ORD-1101,2026-01-13,Rahul Mehta,West,Office Supplies,Printer Paper Box,9,42.41,381.69,Cash,Completed,2026-01
+ORD-1075,2026-01-14,Meera Joshi,North,Office Supplies,Printer Paper Box,7,41.78,292.46,Bank Transfer,Pending,2026-01
+ORD-1157,2026-01-14,Ananya Gupta,South,Office Supplies,Printer Paper Box,2,42.44,84.88,Bank Transfer,Pending,2026-01
+ORD-1190,2026-01-15,Priya Nair,West,Electronics,Wireless Mouse,4,34.33,137.32,Credit Card,Completed,2026-01
+ORD-1178,2026-01-16,Meera Joshi,South,Electronics,USB-C Hub,2,56.81,113.62,Bank Transfer,Completed,2026-01
+ORD-1205,2026-01-16,Rahul Mehta,West,Furniture,Standing Desk,5,547.7,2738.5,UPI,Completed,2026-01
+ORD-1113,2026-01-17,Ananya Gupta,West,Office Supplies,Printer Paper Box,6,43.36,260.16,Cash,Completed,2026-01
+ORD-1203,2026-01-17,Divya Menon,South,Office Supplies,Gel Pens Pack,5,14.43,72.15,Bank Transfer,Completed,2026-01
+ORD-1028,2026-01-18,Neha Reddy,North,Furniture,Monitor Stand,9,75.05,675.45,Bank Transfer,Completed,2026-01
+ORD-1109,2026-01-18,Ananya Gupta,East,Furniture,Monitor Stand,5,75.79,378.95,Credit Card,Completed,2026-01
+ORD-1179,2026-01-20,Neha Reddy,East,Office Supplies,Printer Paper Box,10,41.81,418.1,Bank Transfer,Completed,2026-01
+ORD-1137,2026-01-21,Divya Menon,North,Office Supplies,Gel Pens Pack,7,14.34,100.38,Credit Card,Completed,2026-01
+ORD-1236,2026-01-21,Rohan Verma,South,Furniture,Monitor Stand,8,71.29,570.32,Credit Card,Completed,2026-01
+ORD-1048,2026-01-22,Vikram Patel,West,Electronics,Wireless Mouse,9,35.96,323.64,UPI,Completed,2026-01
+ORD-1189,2026-01-22,Rohan Verma,South,Office Supplies,Notebook Set,3,22.99,68.97,Bank Transfer,Completed,2026-01
+ORD-1022,2026-01-24,Guest Customer,North,Furniture,Standing Desk,4,547.4,2189.6,UPI,Completed,2026-01
+ORD-1014,2026-01-25,Karthik Rao,West,Furniture,Monitor Stand,8,76.3,610.4,Credit Card,Completed,2026-01
+ORD-1079,2026-01-25,Karthik Rao,North,Electronics,USB-C Hub,6,55.94,335.64,Bank Transfer,Completed,2026-01
+ORD-1122,2026-01-25,Rahul Mehta,East,Furniture,Monitor Stand,7,76.91,538.37,Bank Transfer,Completed,2026-01
+ORD-1167,2026-01-26,Rohan Verma,South,Furniture,Ergonomic Chair,4,318.82,1275.28,Cash,Completed,2026-01
+ORD-1080,2026-01-27,Guest Customer,North,Office Supplies,Notebook Set,7,23.34,163.38,Cash,Completed,2026-01
+ORD-1176,2026-01-27,Priya Nair,North,Furniture,Standing Desk,6,559.56,3357.36,Bank Transfer,Completed,2026-01
+ORD-1202,2026-01-27,Siddharth Kulkarni,North,Electronics,Wireless Mouse,10,33.71,337.1,UPI,Completed,2026-01
+ORD-1055,2026-01-30,Meera Joshi,North,Office Supplies,Notebook Set,5,23.79,118.95,Cash,Completed,2026-01
+ORD-1168,2026-01-30,Neha Reddy,East,Furniture,Monitor Stand,6,75.16,450.96,UPI,Completed,2026-01
+ORD-1045,2026-01-31,Guest Customer,South,Electronics,USB-C Hub,1,53.77,53.77,Cash,Completed,2026-01
+ORD-1235,2026-01-31,Divya Menon,East,Office Supplies,Notebook Set,5,23.13,115.65,UPI,Completed,2026-01
+ORD-1021,2026-02-04,Sneha Iyer,North,Electronics,Wireless Mouse,6,34.2,205.2,UPI,Pending,2026-02
+ORD-1095,2026-02-05,Rahul Mehta,East,Electronics,Wireless Mouse,9,35.03,315.27,Credit Card,Pending,2026-02
+ORD-1082,2026-02-06,Divya Menon,South,Electronics,Wireless Mouse,5,34.44,172.2,Cash,Completed,2026-02
+ORD-1074,2026-02-07,Aarav Sharma,East,Office Supplies,Notebook Set,2,24.39,48.78,Credit Card,Pending,2026-02
+ORD-1210,2026-02-07,Karthik Rao,North,Electronics,USB-C Hub,8,57.53,460.24,Bank Transfer,Pending,2026-02
+ORD-1009,2026-02-10,Siddharth Kulkarni,East,Electronics,Laptop Pro 15,3,1250.96,3752.88,UPI,Cancelled,2026-02
+ORD-1112,2026-02-10,Ananya Gupta,North,Furniture,Monitor Stand,8,77.19,617.52,UPI,Completed,2026-02
+ORD-1229,2026-02-11,Siddharth Kulkarni,South,Furniture,Ergonomic Chair,6,312.61,1875.66,Bank Transfer,Completed,2026-02
+ORD-1016,2026-02-12,Aarav Sharma,North,Office Supplies,Gel Pens Pack,8,15.6,124.8,Cash,Completed,2026-02
+ORD-1214,2026-02-12,Siddharth Kulkarni,West,Office Supplies,Gel Pens Pack,5,14.4,72.0,Cash,Completed,2026-02
+ORD-1161,2026-02-13,Meera Joshi,East,Furniture,Standing Desk,10,516.42,5164.2,UPI,Completed,2026-02
+ORD-1085,2026-02-14,Aarav Sharma,South,Office Supplies,Printer Paper Box,7,40.2,281.4,Bank Transfer,Completed,2026-02
+ORD-1204,2026-02-14,Divya Menon,South,Furniture,Ergonomic Chair,7,332.27,2325.89,Cash,Completed,2026-02
+ORD-1224,2026-02-14,Sneha Iyer,South,Office Supplies,Printer Paper Box,3,40.06,120.18,Cash,Completed,2026-02
+ORD-1046,2026-02-15,Meera Joshi,South,Electronics,Laptop Pro 15,10,1256.67,12566.7,Credit Card,Completed,2026-02
+ORD-1107,2026-02-16,Karthik Rao,East,Furniture,Standing Desk,8,548.69,4389.52,Bank Transfer,Completed,2026-02
+ORD-1132,2026-02-17,Siddharth Kulkarni,North,Electronics,Laptop Pro 15,6,1303.56,7821.36,Credit Card,Completed,2026-02
+ORD-1133,2026-02-19,Ananya Gupta,South,Furniture,Monitor Stand,1,76.64,76.64,Bank Transfer,Completed,2026-02
+ORD-1227,2026-02-19,Meera Joshi,South,Electronics,Laptop Pro 15,9,1302.25,11720.25,Credit Card,Completed,2026-02
+ORD-1162,2026-02-20,Ananya Gupta,South,Electronics,Wireless Mouse,7,34.41,240.87,Cash,Completed,2026-02
+ORD-1111,2026-02-21,Ananya Gupta,North,Electronics,USB-C Hub,3,57.73,173.19,Cash,Completed,2026-02
+ORD-1222,2026-02-21,Vikram Patel,East,Furniture,Standing Desk,5,517.7,2588.5,Credit Card,Cancelled,2026-02
+ORD-1149,2026-02-22,Rahul Mehta,West,Furniture,Monitor Stand,9,76.81,691.29,UPI,Completed,2026-02
+ORD-1218,2026-02-22,Siddharth Kulkarni,North,Furniture,Standing Desk,6,529.65,3177.9,Credit Card,Completed,2026-02
+ORD-1005,2026-02-23,Siddharth Kulkarni,South,Electronics,Wireless Mouse,5,33.82,169.1,UPI,Completed,2026-02
+ORD-1156,2026-02-23,Karthik Rao,West,Electronics,USB-C Hub,7,53.14,371.98,Bank Transfer,Cancelled,2026-02
+ORD-1200,2026-02-23,Neha Reddy,West,Furniture,Standing Desk,10,517.88,5178.8,Credit Card,Completed,2026-02
+ORD-1003,2026-02-25,Neha Reddy,North,Electronics,Wireless Mouse,7,36.22,253.54,Bank Transfer,Completed,2026-02
+ORD-1139,2026-02-25,Priya Nair,North,Electronics,Wireless Mouse,4,35.14,140.56,Credit Card,Completed,2026-02
+ORD-1152,2026-02-25,Rahul Mehta,East,Office Supplies,Gel Pens Pack,6,15.24,91.44,Cash,Completed,2026-02
+ORD-1234,2026-02-26,Priya Nair,East,Furniture,Ergonomic Chair,8,315.89,2527.12,Bank Transfer,Completed,2026-02
+ORD-1183,2026-02-27,Rohan Verma,North,Office Supplies,Gel Pens Pack,5,15.48,77.4,Bank Transfer,Completed,2026-02
+ORD-1230,2026-02-27,Vikram Patel,East,Furniture,Standing Desk,2,558.99,1117.98,Cash,Completed,2026-02
+ORD-1062,2026-02-28,Aarav Sharma,North,Office Supplies,Printer Paper Box,8,41.76,334.08,Credit Card,Pending,2026-02
+ORD-1066,2026-02-28,Rohan Verma,South,Furniture,Monitor Stand,4,76.33,305.32,Bank Transfer,Completed,2026-02
+ORD-1050,2026-03-01,Siddharth Kulkarni,West,Furniture,Standing Desk,8,562.89,4503.12,UPI,Completed,2026-03
+ORD-1207,2026-03-01,Sneha Iyer,South,Electronics,Wireless Mouse,8,35.12,280.96,Bank Transfer,Completed,2026-03
+ORD-1208,2026-03-02,Rohan Verma,East,Furniture,Monitor Stand,10,76.53,765.3,Credit Card,Cancelled,2026-03
+ORD-1232,2026-03-03,Karthik Rao,East,Office Supplies,Printer Paper Box,9,42.65,383.85,Bank Transfer,Completed,2026-03
+ORD-1063,2026-03-04,Meera Joshi,South,Office Supplies,Printer Paper Box,4,42.46,169.84,Credit Card,Completed,2026-03
+ORD-1117,2026-03-04,Ananya Gupta,West,Furniture,Standing Desk,1,521.54,521.54,Credit Card,Completed,2026-03
+ORD-1143,2026-03-04,Vikram Patel,West,Office Supplies,Printer Paper Box,3,43.07,129.21,UPI,Completed,2026-03
+ORD-1196,2026-03-04,Ananya Gupta,West,Electronics,Laptop Pro 15,1,1266.99,1266.99,Bank Transfer,Completed,2026-03
+ORD-1032,2026-03-05,Guest Customer,South,Office Supplies,Gel Pens Pack,6,15.68,94.08,Bank Transfer,Pending,2026-03
+ORD-1115,2026-03-06,Siddharth Kulkarni,North,Office Supplies,Notebook Set,6,24.27,145.62,Bank Transfer,Completed,2026-03
+ORD-1182,2026-03-06,Priya Nair,South,Furniture,Monitor Stand,2,76.69,153.38,Bank Transfer,Completed,2026-03
+ORD-1068,2026-03-07,Sneha Iyer,East,Furniture,Standing Desk,4,565.0,2260.0,Cash,Pending,2026-03
+ORD-1192,2026-03-09,Rohan Verma,West,Electronics,Wireless Mouse,7,33.44,234.08,Bank Transfer,Completed,2026-03
+ORD-1051,2026-03-10,Meera Joshi,North,Electronics,Wireless Mouse,8,35.33,282.64,Bank Transfer,Completed,2026-03
+ORD-1128,2026-03-12,Vikram Patel,West,Electronics,Wireless Mouse,8,34.44,275.52,Cash,Pending,2026-03
+ORD-1142,2026-03-12,Sneha Iyer,North,Electronics,Wireless Mouse,3,35.4,106.2,Cash,Pending,2026-03
+ORD-1186,2026-03-12,Rahul Mehta,East,Furniture,Ergonomic Chair,5,331.13,1655.65,Credit Card,Pending,2026-03
+ORD-1026,2026-03-13,Vikram Patel,West,Office Supplies,Notebook Set,6,25.05,150.3,Bank Transfer,Completed,2026-03
+ORD-1042,2026-03-13,Meera Joshi,West,Furniture,Ergonomic Chair,8,314.76,2518.08,Cash,Completed,2026-03
+ORD-1056,2026-03-15,Karthik Rao,North,Office Supplies,Gel Pens Pack,6,15.31,91.86,UPI,Completed,2026-03
+ORD-1131,2026-03-15,Aarav Sharma,North,Furniture,Standing Desk,6,548.22,3289.32,Credit Card,Cancelled,2026-03
+ORD-1175,2026-03-15,Ananya Gupta,West,Office Supplies,Gel Pens Pack,7,15.11,105.77,Credit Card,Completed,2026-03
+ORD-1124,2026-03-18,Neha Reddy,East,Electronics,Laptop Pro 15,5,1309.99,6549.95,Credit Card,Completed,2026-03
+ORD-1217,2026-03-18,Vikram Patel,North,Electronics,Wireless Mouse,1,33.79,33.79,Cash,Completed,2026-03
+ORD-1094,2026-03-21,Ananya Gupta,East,Office Supplies,Printer Paper Box,4,42.61,170.44,Credit Card,Pending,2026-03
+ORD-1238,2026-03-21,Vikram Patel,West,Electronics,Wireless Mouse,5,33.83,169.15,Bank Transfer,Completed,2026-03
+ORD-1006,2026-03-22,Siddharth Kulkarni,North,Furniture,Standing Desk,9,524.48,4720.32,Bank Transfer,Completed,2026-03
+ORD-1019,2026-03-22,Priya Nair,East,Furniture,Ergonomic Chair,9,308.19,2773.71,Cash,Completed,2026-03
+ORD-1105,2026-03-22,Ananya Gupta,West,Office Supplies,Notebook Set,8,23.41,187.28,Cash,Cancelled,2026-03
+ORD-1110,2026-03-22,Vikram Patel,North,Furniture,Ergonomic Chair,8,319.97,2559.76,UPI,Completed,2026-03
+ORD-1199,2026-03-23,Priya Nair,South,Furniture,Standing Desk,4,520.35,2081.4,UPI,Completed,2026-03
+ORD-1054,2026-03-24,Rahul Mehta,East,Electronics,USB-C Hub,5,53.84,269.2,Cash,Completed,2026-03
+ORD-1059,2026-03-24,Karthik Rao,West,Furniture,Ergonomic Chair,8,305.4,2443.2,Cash,Completed,2026-03
+ORD-1119,2026-03-25,Meera Joshi,South,Furniture,Monitor Stand,3,78.72,236.16,Bank Transfer,Pending,2026-03
+ORD-1171,2026-03-25,Divya Menon,North,Office Supplies,Gel Pens Pack,2,15.04,30.08,Cash,Completed,2026-03
+ORD-1195,2026-03-25,Sneha Iyer,West,Office Supplies,Notebook Set,10,23.5,235.0,UPI,Completed,2026-03
+ORD-1013,2026-03-26,Divya Menon,South,Office Supplies,Notebook Set,8,23.31,186.48,Cash,Completed,2026-03
+ORD-1150,2026-03-26,Guest Customer,South,Office Supplies,Printer Paper Box,1,40.98,40.98,Bank Transfer,Completed,2026-03
+ORD-1061,2026-03-28,Meera Joshi,North,Office Supplies,Printer Paper Box,10,43.91,439.1,Cash,Pending,2026-03
+ORD-1225,2026-03-28,Neha Reddy,East,Furniture,Standing Desk,8,565.51,4524.08,Bank Transfer,Pending,2026-03
+ORD-1058,2026-03-29,Rohan Verma,North,Furniture,Standing Desk,2,558.22,1116.44,Bank Transfer,Completed,2026-03
+ORD-1239,2026-03-29,Sneha Iyer,South,Furniture,Monitor Stand,6,71.39,428.34,Cash,Completed,2026-03
+ORD-1145,2026-03-30,Meera Joshi,East,Office Supplies,Notebook Set,10,23.16,231.6,Cash,Completed,2026-03
+ORD-1191,2026-03-30,Priya Nair,East,Office Supplies,Notebook Set,7,24.6,172.2,UPI,Completed,2026-03
+ORD-1206,2026-03-30,Vikram Patel,East,Office Supplies,Notebook Set,3,22.86,68.58,UPI,Completed,2026-03
+ORD-1102,2026-04-01,Rahul Mehta,South,Office Supplies,Printer Paper Box,2,42.1,84.2,Credit Card,Completed,2026-04
+ORD-1158,2026-04-02,Neha Reddy,West,Office Supplies,Printer Paper Box,6,40.26,241.56,Cash,Completed,2026-04
+ORD-1201,2026-04-02,Karthik Rao,North,Office Supplies,Notebook Set,4,24.77,99.08,Bank Transfer,Completed,2026-04
+ORD-1004,2026-04-03,Priya Nair,North,Furniture,Ergonomic Chair,5,328.74,1643.7,UPI,Completed,2026-04
+ORD-1164,2026-04-04,Meera Joshi,South,Furniture,Ergonomic Chair,5,334.5,1672.5,Credit Card,Completed,2026-04
+ORD-1118,2026-04-05,Guest Customer,North,Office Supplies,Notebook Set,2,23.09,46.18,Bank Transfer,Completed,2026-04
+ORD-1219,2026-04-05,Rohan Verma,North,Office Supplies,Gel Pens Pack,5,14.65,73.25,Cash,Completed,2026-04
+ORD-1098,2026-04-06,Guest Customer,North,Electronics,Wireless Mouse,7,34.2,239.4,UPI,Completed,2026-04
+ORD-1240,2026-04-07,Neha Reddy,North,Office Supplies,Notebook Set,7,24.39,170.73,Credit Card,Completed,2026-04
+ORD-1037,2026-04-08,Priya Nair,West,Furniture,Ergonomic Chair,9,312.9,2816.1,Cash,Completed,2026-04
+ORD-1008,2026-04-09,Rahul Mehta,East,Office Supplies,Gel Pens Pack,7,15.27,106.89,Credit Card,Cancelled,2026-04
+ORD-1034,2026-04-09,Karthik Rao,North,Furniture,Ergonomic Chair,6,321.36,1928.16,Bank Transfer,Completed,2026-04
+ORD-1065,2026-04-09,Siddharth Kulkarni,South,Electronics,Wireless Mouse,5,35.26,176.3,Bank Transfer,Completed,2026-04
+ORD-1159,2026-04-10,Priya Nair,North,Furniture,Monitor Stand,6,74.59,447.54,Bank Transfer,Completed,2026-04
+ORD-1141,2026-04-11,Karthik Rao,North,Electronics,USB-C Hub,10,57.63,576.3,Credit Card,Pending,2026-04
+ORD-1069,2026-04-12,Priya Nair,North,Furniture,Standing Desk,1,544.57,544.57,Bank Transfer,Completed,2026-04
+ORD-1170,2026-04-12,Neha Reddy,West,Furniture,Ergonomic Chair,1,304.14,304.14,Cash,Completed,2026-04
+ORD-1180,2026-04-12,Divya Menon,South,Office Supplies,Printer Paper Box,6,43.38,260.28,Bank Transfer,Completed,2026-04
+ORD-1087,2026-04-13,Siddharth Kulkarni,West,Electronics,Wireless Mouse,1,34.03,34.03,Bank Transfer,Pending,2026-04
+ORD-1044,2026-04-14,Neha Reddy,East,Furniture,Standing Desk,4,535.98,2143.92,Bank Transfer,Completed,2026-04
+ORD-1086,2026-04-14,Neha Reddy,North,Furniture,Standing Desk,8,522.28,4178.24,Bank Transfer,Completed,2026-04
+ORD-1121,2026-04-14,Meera Joshi,West,Electronics,Laptop Pro 15,5,1232.82,6164.1,UPI,Completed,2026-04
+ORD-1237,2026-04-14,Rahul Mehta,West,Office Supplies,Gel Pens Pack,6,15.35,92.1,UPI,Completed,2026-04
+ORD-1024,2026-04-15,Neha Reddy,South,Electronics,USB-C Hub,10,57.1,571.0,UPI,Pending,2026-04
+ORD-1078,2026-04-16,Rohan Verma,West,Office Supplies,Gel Pens Pack,3,14.72,44.16,Credit Card,Completed,2026-04
+ORD-1130,2026-04-16,Karthik Rao,North,Office Supplies,Gel Pens Pack,7,14.26,99.82,UPI,Completed,2026-04
+ORD-1146,2026-04-16,Guest Customer,South,Office Supplies,Notebook Set,6,23.48,140.88,Bank Transfer,Completed,2026-04
+ORD-1031,2026-04-17,Priya Nair,West,Furniture,Ergonomic Chair,5,308.72,1543.6,UPI,Completed,2026-04
+ORD-1099,2026-04-17,Priya Nair,North,Office Supplies,Printer Paper Box,7,41.47,290.29,Credit Card,Completed,2026-04
+ORD-1194,2026-04-17,Rahul Mehta,North,Furniture,Standing Desk,4,540.11,2160.44,Credit Card,Completed,2026-04
+ORD-1223,2026-04-17,Karthik Rao,North,Electronics,USB-C Hub,8,56.57,452.56,Credit Card,Cancelled,2026-04
+ORD-1007,2026-04-20,Aarav Sharma,East,Office Supplies,Printer Paper Box,1,42.04,42.04,UPI,Completed,2026-04
+ORD-1027,2026-04-22,Neha Reddy,West,Furniture,Monitor Stand,5,74.14,370.7,Credit Card,Completed,2026-04
+ORD-1106,2026-04-22,Rahul Mehta,West,Office Supplies,Gel Pens Pack,8,14.99,119.92,UPI,Completed,2026-04
+ORD-1108,2026-04-22,Aarav Sharma,North,Electronics,Laptop Pro 15,7,1232.91,8630.37,Cash,Completed,2026-04
+ORD-1012,2026-04-23,Sneha Iyer,North,Office Supplies,Gel Pens Pack,10,14.76,147.6,Credit Card,Completed,2026-04
+ORD-1092,2026-04-23,Aarav Sharma,South,Office Supplies,Notebook Set,9,23.73,213.57,Bank Transfer,Completed,2026-04
+ORD-1072,2026-04-24,Karthik Rao,North,Furniture,Monitor Stand,2,75.33,150.66,Bank Transfer,Cancelled,2026-04
+ORD-1226,2026-04-24,Vikram Patel,North,Office Supplies,Printer Paper Box,4,43.35,173.4,Bank Transfer,Pending,2026-04
+ORD-1089,2026-04-25,Divya Menon,East,Furniture,Monitor Stand,8,74.77,598.16,Credit Card,Completed,2026-04
+ORD-1033,2026-04-26,Vikram Patel,East,Furniture,Ergonomic Chair,1,324.06,324.06,Cash,Pending,2026-04
+ORD-1071,2026-04-27,Divya Menon,West,Office Supplies,Notebook Set,8,24.92,199.36,UPI,Completed,2026-04
+ORD-1097,2026-05-01,Rohan Verma,West,Furniture,Monitor Stand,3,77.09,231.27,Bank Transfer,Completed,2026-05
+ORD-1100,2026-05-01,Neha Reddy,West,Office Supplies,Gel Pens Pack,2,14.28,28.56,Credit Card,Completed,2026-05
+ORD-1047,2026-05-03,Karthik Rao,South,Furniture,Monitor Stand,5,78.31,391.55,Bank Transfer,Cancelled,2026-05
+ORD-1129,2026-05-03,Sneha Iyer,East,Furniture,Ergonomic Chair,6,308.39,1850.34,Bank Transfer,Cancelled,2026-05
+ORD-1127,2026-05-04,Neha Reddy,East,Furniture,Ergonomic Chair,1,334.13,334.13,UPI,Completed,2026-05
+ORD-1216,2026-05-04,Sneha Iyer,South,Office Supplies,Printer Paper Box,3,40.56,121.68,Cash,Completed,2026-05
+ORD-1084,2026-05-05,Rohan Verma,North,Furniture,Standing Desk,9,513.42,4620.78,Credit Card,Completed,2026-05
+ORD-1173,2026-05-05,Ananya Gupta,South,Electronics,USB-C Hub,8,53.28,426.24,UPI,Completed,2026-05
+ORD-1138,2026-05-06,Rahul Mehta,West,Office Supplies,Notebook Set,1,23.12,23.12,Cash,Pending,2026-05
+ORD-1151,2026-05-06,Karthik Rao,North,Office Supplies,Notebook Set,9,25.07,225.63,Credit Card,Completed,2026-05
+ORD-1209,2026-05-06,Divya Menon,North,Electronics,Wireless Mouse,3,33.32,99.96,UPI,Completed,2026-05
+ORD-1228,2026-05-06,Vikram Patel,South,Office Supplies,Gel Pens Pack,6,15.13,90.78,Cash,Cancelled,2026-05
+ORD-1187,2026-05-07,Ananya Gupta,South,Electronics,Wireless Mouse,2,35.1,70.2,Credit Card,Completed,2026-05
+ORD-1057,2026-05-08,Karthik Rao,East,Office Supplies,Notebook Set,6,25.15,150.9,Cash,Completed,2026-05
+ORD-1060,2026-05-09,Rohan Verma,North,Furniture,Monitor Stand,7,76.33,534.31,Cash,Pending,2026-05
+ORD-1153,2026-05-09,Ananya Gupta,North,Electronics,USB-C Hub,10,53.58,535.8,UPI,Cancelled,2026-05
+ORD-1018,2026-05-11,Divya Menon,North,Electronics,USB-C Hub,2,54.47,108.94,UPI,Completed,2026-05
+ORD-1231,2026-05-11,Ananya Gupta,East,Office Supplies,Notebook Set,6,23.96,143.76,Credit Card,Completed,2026-05
+ORD-1134,2026-05-12,Guest Customer,West,Electronics,Wireless Mouse,6,36.69,220.14,UPI,Completed,2026-05
+ORD-1123,2026-05-13,Vikram Patel,South,Electronics,USB-C Hub,7,53.14,371.98,Bank Transfer,Completed,2026-05
+ORD-1197,2026-05-16,Sneha Iyer,West,Office Supplies,Printer Paper Box,4,42.89,171.56,UPI,Cancelled,2026-05
+ORD-1011,2026-05-17,Sneha Iyer,West,Electronics,USB-C Hub,6,55.68,334.08,UPI,Cancelled,2026-05
+ORD-1015,2026-05-18,Rahul Mehta,West,Electronics,USB-C Hub,8,53.62,428.96,Cash,Completed,2026-05
+ORD-1010,2026-05-19,Guest Customer,East,Electronics,Laptop Pro 15,1,1303.64,1303.64,Credit Card,Completed,2026-05
+ORD-1052,2026-05-19,Sneha Iyer,North,Office Supplies,Gel Pens Pack,2,15.35,30.7,Cash,Completed,2026-05
+ORD-1023,2026-05-20,Aarav Sharma,South,Furniture,Monitor Stand,2,73.56,147.12,Credit Card,Completed,2026-05
+ORD-1104,2026-05-20,Meera Joshi,West,Electronics,USB-C Hub,1,55.72,55.72,Bank Transfer,Cancelled,2026-05
+ORD-1043,2026-05-23,Guest Customer,South,Office Supplies,Notebook Set,8,23.48,187.84,Cash,Completed,2026-05
+ORD-1155,2026-05-25,Vikram Patel,North,Office Supplies,Notebook Set,5,23.45,117.25,Cash,Completed,2026-05
+ORD-1135,2026-05-27,Siddharth Kulkarni,East,Furniture,Standing Desk,8,549.06,4392.48,Credit Card,Completed,2026-05
+ORD-1053,2026-05-28,Siddharth Kulkarni,West,Electronics,USB-C Hub,4,57.29,229.16,Cash,Completed,2026-05
+ORD-1067,2026-05-29,Rohan Verma,North,Electronics,USB-C Hub,10,55.68,556.8,Bank Transfer,Cancelled,2026-05
+ORD-1198,2026-05-29,Rohan Verma,South,Office Supplies,Notebook Set,6,22.98,137.88,Cash,Completed,2026-05
+ORD-1125,2026-05-30,Aarav Sharma,West,Electronics,USB-C Hub,9,52.42,471.78,UPI,Completed,2026-05
+ORD-1002,2026-06-04,Aarav Sharma,South,Office Supplies,Notebook Set,8,23.33,186.64,Cash,Completed,2026-06
+ORD-1091,2026-06-04,Neha Reddy,South,Office Supplies,Notebook Set,5,23.05,115.25,Cash,Cancelled,2026-06
+ORD-1163,2026-06-04,Meera Joshi,East,Office Supplies,Gel Pens Pack,5,15.7,78.5,Cash,Completed,2026-06
+ORD-1039,2026-06-05,Karthik Rao,East,Electronics,USB-C Hub,3,57.36,172.08,Credit Card,Completed,2026-06
+ORD-1049,2026-06-06,Priya Nair,South,Furniture,Ergonomic Chair,7,309.03,2163.21,Credit Card,Completed,2026-06
+ORD-1126,2026-06-06,Rohan Verma,South,Electronics,Laptop Pro 15,6,1312.27,7873.62,Bank Transfer,Completed,2026-06
+ORD-1136,2026-06-07,Rahul Mehta,South,Furniture,Ergonomic Chair,4,327.93,1311.72,Cash,Completed,2026-06
+ORD-1177,2026-06-07,Guest Customer,South,Furniture,Ergonomic Chair,8,321.03,2568.24,Bank Transfer,Pending,2026-06
+ORD-1077,2026-06-09,Neha Reddy,East,Office Supplies,Notebook Set,4,23.89,95.56,Bank Transfer,Completed,2026-06
+ORD-1081,2026-06-09,Ananya Gupta,North,Office Supplies,Notebook Set,10,22.87,228.7,Bank Transfer,Completed,2026-06
+ORD-1185,2026-06-10,Guest Customer,West,Office Supplies,Printer Paper Box,5,43.67,218.35,Credit Card,Pending,2026-06
+ORD-1041,2026-06-12,Meera Joshi,West,Electronics,USB-C Hub,2,55.64,111.28,Bank Transfer,Completed,2026-06
+ORD-1165,2026-06-12,Divya Menon,East,Furniture,Ergonomic Chair,5,329.25,1646.25,Cash,Completed,2026-06
+ORD-1001,2026-06-13,Priya Nair,East,Electronics,Laptop Pro 15,1,1279.56,1279.56,UPI,Completed,2026-06
+ORD-1114,2026-06-13,Rohan Verma,South,Electronics,USB-C Hub,5,56.82,284.1,Credit Card,Completed,2026-06
+ORD-1211,2026-06-13,Vikram Patel,South,Furniture,Monitor Stand,3,76.33,228.99,Bank Transfer,Completed,2026-06
+ORD-1233,2026-06-13,Neha Reddy,East,Furniture,Monitor Stand,6,76.33,457.98,UPI,Pending,2026-06
+ORD-1076,2026-06-14,Priya Nair,West,Electronics,Laptop Pro 15,6,1273.26,7639.56,Cash,Pending,2026-06
+ORD-1088,2026-06-15,Siddharth Kulkarni,North,Furniture,Ergonomic Chair,4,309.55,1238.2,UPI,Completed,2026-06
+ORD-1038,2026-06-16,Priya Nair,South,Electronics,Laptop Pro 15,9,1265.17,11386.53,Credit Card,Completed,2026-06
+ORD-1174,2026-06-17,Aarav Sharma,West,Office Supplies,Printer Paper Box,8,41.95,335.6,Cash,Completed,2026-06
+ORD-1030,2026-06-18,Aarav Sharma,East,Furniture,Standing Desk,5,549.33,2746.65,UPI,Completed,2026-06
+ORD-1017,2026-06-19,Aarav Sharma,South,Electronics,USB-C Hub,6,55.44,332.64,Credit Card,Completed,2026-06
+ORD-1064,2026-06-20,Vikram Patel,East,Office Supplies,Gel Pens Pack,6,14.36,86.16,UPI,Completed,2026-06
+ORD-1036,2026-06-21,Priya Nair,North,Electronics,USB-C Hub,1,57.24,57.24,Credit Card,Cancelled,2026-06
+ORD-1213,2026-06-21,Neha Reddy,North,Office Supplies,Gel Pens Pack,8,15.29,122.32,UPI,Completed,2026-06
+ORD-1083,2026-06-22,Rahul Mehta,West,Furniture,Standing Desk,2,545.78,1091.56,Cash,Completed,2026-06
+ORD-1144,2026-06-22,Divya Menon,East,Furniture,Ergonomic Chair,5,317.36,1586.8,UPI,Pending,2026-06
+ORD-1147,2026-06-22,Aarav Sharma,North,Electronics,Laptop Pro 15,1,1247.42,1247.42,UPI,Completed,2026-06
+ORD-1172,2026-06-22,Rahul Mehta,South,Electronics,Wireless Mouse,1,34.32,34.32,UPI,Completed,2026-06
+ORD-1093,2026-06-23,Ananya Gupta,East,Furniture,Standing Desk,9,531.0,4779.0,UPI,Completed,2026-06
+ORD-1188,2026-06-24,Karthik Rao,North,Office Supplies,Gel Pens Pack,4,14.27,57.08,Credit Card,Completed,2026-06
+ORD-1040,2026-06-28,Siddharth Kulkarni,North,Electronics,Wireless Mouse,7,34.44,241.08,Cash,Completed,2026-06
+ORD-1154,2026-06-28,Aarav Sharma,North,Furniture,Standing Desk,3,518.05,1554.15,Credit Card,Completed,2026-06
+ORD-1025,2026-06-29,Sneha Iyer,North,Office Supplies,Printer Paper Box,8,40.74,325.92,UPI,Pending,2026-06
+ORD-1148,2026-06-30,Vikram Patel,South,Office Supplies,Printer Paper Box,3,41.5,124.5,Bank Transfer,Completed,2026-06

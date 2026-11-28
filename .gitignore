@@ -1,0 +1,13 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
